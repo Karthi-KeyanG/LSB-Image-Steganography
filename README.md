@@ -53,4 +53,4 @@ gcc *.c -o steganography
 - Improved problem-solving and modular programming skills.
 
 ## Author
-Karthik N
+Karthi-KeyanG
